@@ -71,7 +71,8 @@ section,main>div.panel{position:relative}
 .offerings{padding:130px 0 170px;background:linear-gradient(var(--slate),var(--pale-mint))}
 .offerings .two{grid-template-columns:4fr 6fr;align-items:center;margin-bottom:110px}
 .offerings .two p:last-child{margin:0}
-.cards{display:grid;grid-template-columns:repeat(3,261px);gap:24px 40px;justify-content:center}
+.cards{display:flex;flex-wrap:wrap;gap:24px 40px;justify-content:center;max-width:870px}
+.cards .card{width:261px}
 .card{position:relative;display:flex;align-items:flex-end;justify-content:space-between;aspect-ratio:261/392;padding:18px;border-radius:20px;overflow:hidden;text-decoration:none;font:700 23px/1.06 var(--sans);text-transform:uppercase;color:#fff}
 .card::after{content:"";position:absolute;inset:0;background:linear-gradient(#0a0f2a55,#0a0f2a77);transition:opacity .25s}
 .card:hover::after{opacity:.4}
@@ -232,7 +233,7 @@ section,main>div.panel{position:relative}
 /* TABLET + PHONE */
 @media (max-width:1000px){
   .about .two,.shamvara .two,.class-card,.retreat,.massage .two{grid-template-columns:1fr;gap:56px}
-  .cards{grid-template-columns:repeat(2,minmax(0,261px));gap:18px}
+  .cards{gap:18px;max-width:560px} .cards .card{width:min(261px,calc(50% - 9px))}
   .quotes{grid-template-columns:minmax(0,480px);gap:20px} .quotes figure:nth-child(2){margin:0}
   .shamvara .two{margin-bottom:70px} .shamvara .two .rounded{max-width:480px;margin-inline:auto}
 }

@@ -22,7 +22,7 @@
       <ul class="nav">
         <li><a class="tag-link" href="#massage">Massage</a></li>
         <li><a class="tag-link" href="#focusing">Focusing</a></li>
-        <li><a class="tag-link" href="#doula">Doula</a></li>
+        <template data-hidden="doula"><li><a class="tag-link" href="#doula">Doula</a></li></template>
         <li><a class="tag-link" href="#river">River Experiences</a></li>
         <li><a class="tag-link" href="#shamvara">Shamvara</a></li>
         <li><a class="tag-link" href="#classes">Tai Chi / Qi Gong</a></li>
@@ -62,10 +62,12 @@
         <img class="bg" src="images/service-river.jpg" alt="">
         <span>Mindful River Tours &amp; Retreats</span><b aria-hidden="true">→</b>
       </a>
+      <template data-hidden="doula">
       <a class="card" href="#doula">
         <img class="bg" src="images/service-birth.jpg" alt="">
         <span>Birth Support</span><b aria-hidden="true">→</b>
       </a>
+      </template>
       <a class="card" href="#focusing">
         <img class="bg" src="images/service-focusing.jpg" alt="">
         <span>Focusing Sessions</span><b aria-hidden="true">→</b>
@@ -109,7 +111,7 @@
             <p>I am a nature lover, living an inspired and grateful existance in the Blue Ridge Mountains of Virginia. I enjoy kayaking the nearby rivers reglarly, photographing wildlife and scenery, taking in the incredible beauty and flow.</p>
             <p>I have loved being a massage therapist for 30 years and still growing. I was a core instructor at the <a href="https://www.facebook.com/pages/category/Medical---Health/Blue-Ridge-School-of-Massage-Yoga-145944215426495/">Blue Ridge School of Massage and Yoga</a>, where I also ran their continuing education program. It’s one of my legacies to have so many talented hands out there easing suffering. I run the backstage massage area at FloydFest and YogaJam which can serve as a reunion of teachers and students, as well as a beautiful way to share with new friends, similar intentions and skills.</p>
             <p>I have loved Tai Qi even longer! Since I was 16. I enjoy many internal traditional taoist meditation and martial arts, like Bagua, Qi Gong, Shaolin Kung Fu, Broadsword and Staff forms, etc.. These practices have been a miraculous pleasurable ally on my journey. They are a key to balance and good health in all ways. Please come to my free zoom meditation and movement session on Sunday mornings at 8am.</p>
-            <p>I am also a <a href="https://focusing.org">Focusing</a> practitioner and experienced <a href="#doula">birth doula</a> (Pregnancy and Birth Assistant)...being of service in the most authentic way, during the most real transitions.</p>
+            <p>I am also a <a href="https://focusing.org">Focusing</a> practitioner and experienced birth doula (Pregnancy and Birth Assistant)...being of service in the most authentic way, during the most real transitions.</p>
             <p>I certified as a death companion, but mostly for friends and family. You are welcome to inquire.</p>
             <p>I love being an artist, and live in my self-built cob house. Creativity is not a choice, but an instinct, another expression and healing of the inner. sometimes whatever manifests might be available at the Shamvara Gift shop.</p>
             <p class="thanks">I’m grateful you’re here!</p>
@@ -135,6 +137,8 @@
   </section>
 
   <!-- ==================== BIRTH DOULA ==================== -->
+  <!-- HIDDEN FOR NOW: waiting on photo approval. See "Hidden doula section" in CLAUDE.md to bring it back. -->
+  <template data-hidden="doula">
   <section class="doula" id="doula">
     <div class="wrap">
       <p class="eyebrow">Birth doula</p>
@@ -169,6 +173,7 @@
       </div>
     </div>
   </section>
+  </template>
 
   <!-- ==================== RIVER TOURS + RETREATS ==================== -->
   <section class="river" id="river">
